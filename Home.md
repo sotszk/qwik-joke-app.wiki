@@ -5,5 +5,4 @@ GitHub の wiki では階層構造をつけることができない。
 ## はじめに
 - [[最初のページ|FirstPage]]
 - [[FirstPage]] 
-- [[First-page]]
-- [[first-a]]
+- [[01_最初のページです]]
