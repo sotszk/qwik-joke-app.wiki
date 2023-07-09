@@ -6,3 +6,4 @@ GitHub の wiki では階層構造をつけることができない。
 - [[最初のページ|FirstPage]]
 - [[FirstPage]] 
 - [[01_最初のページです]]
+- [[02_Mermaid 使えるか]]
