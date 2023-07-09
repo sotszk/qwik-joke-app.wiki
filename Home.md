@@ -1,1 +1,7 @@
-Welcome to the qwik-joke-app wiki!
+GitHub の wiki では階層構造をつけることができない。
+
+なので、Home からリンクを貼ってあげたり、wiki ページを検索性の高いタイトルにしてあげることが重要と思われる。
+
+## はじめに
+- [[first-page]]
+- [[first-a]]
