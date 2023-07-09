@@ -4,4 +4,6 @@ GitHub の wiki では階層構造をつけることができない。
 
 ## はじめに
 - [[first-page]]
+- [[FirstPage]]
+- [[First-page]]
 - [[first-a]]
